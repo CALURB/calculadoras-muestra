@@ -1,0 +1,268 @@
+{
+  "version": "2026-11-25T17:40:00+01:00",
+  "rotacion_segundos": 7,
+  "anuncios": [
+    {
+      "id": "pizzeria-picasso",
+      "activo": true,
+      "anunciante": "Pizzería Picasso",
+      "titulo": "Las mejores pizzas que jamás probarás",
+      "texto": "Pizzería Brasserie en Puerto Banús desde 1982. Pide, recoge y disfruta.",
+      "boton": "Ir a la carta",
+      "url": "https://pizzeriapicasso.com/es/",
+      "logo": "logo-pizzeria-picasso.webp",
+      "logo_alt": "Logotipo de Pizzería Picasso",
+      "imagen": "foto-pizzeria-picasso.webp",
+      "imagen_alt": "Pizza recién horneada de Pizzería Picasso",
+      "colores": {
+        "fondo": "#ffffff",
+        "barra": "#DC0712",
+        "acento": "",
+        "marca": "#DC0712",
+        "tinta": "#0F172A",
+        "apoyo": "#434142",
+        "boton_fondo": "#DC0712",
+        "boton_texto": "#ffffff"
+      },
+      "posiciones": [
+        "cabecera"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "enginai",
+      "activo": true,
+      "anunciante": "EnginAI Global Solutions",
+      "titulo": "Tecnología que trabaja para tu empresa",
+      "texto": "Webs, redes sociales, ERP, CRM y consultoría de IA para pymes.",
+      "boton": "Ver servicios",
+      "url": "https://enginaiglobalsolutions.com/",
+      "logo": "logo-enginai.webp",
+      "logo_alt": "Logotipo de EnginAI Global Solutions",
+      "imagen": "foto-enginai.webp",
+      "imagen_alt": "Oficina luminosa de EnginAI con vistas a Málaga",
+      "colores": {
+        "fondo": "#F3F5F9",
+        "barra": "#0D2B5E",
+        "acento": "",
+        "marca": "#0D2B5E",
+        "tinta": "#0B1C38",
+        "apoyo": "#5A667C",
+        "boton_fondo": "#0D2B5E",
+        "boton_texto": "#ffffff"
+      },
+      "posiciones": [
+        "cabecera"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "marbella-limpieza",
+      "activo": true,
+      "anunciante": "Marbella Limpieza",
+      "titulo": "Limpieza profesional en Marbella y la Costa del Sol",
+      "texto": "Limpieza recurrente de oficinas, comunidades, viviendas y villas.",
+      "boton": "Solicitar presupuesto",
+      "url": "https://marbellalimpieza.es/",
+      "logo": "logo-marbella-limpieza.webp",
+      "logo_alt": "Logotipo de Marbella Limpieza",
+      "imagen": "foto-marbella-limpieza.webp",
+      "imagen_alt": "Zona de espera de una oficina en Marbella, limpia y ordenada",
+      "colores": {
+        "fondo": "#FFF8FC",
+        "barra": "#FB5FAB",
+        "acento": "",
+        "marca": "#C2185B",
+        "tinta": "#0F172A",
+        "apoyo": "#454F5E",
+        "boton_fondo": "#FB5FAB",
+        "boton_texto": "#0F172A"
+      },
+      "posiciones": [
+        "cabecera"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "publiluna",
+      "activo": true,
+      "anunciante": "Publiluna",
+      "titulo": "Hacemos que las marcas despeguen",
+      "texto": "Agencia de publicidad exterior y marketing digital en Estepona, con más de 35 años de experiencia.",
+      "boton": "Conocer Publiluna",
+      "url": "https://publiluna.com/",
+      "logo": "logo-publiluna.webp",
+      "logo_alt": "Logotipo de Publiluna",
+      "imagen": "foto-publiluna.webp",
+      "imagen_alt": "Imagen de la campaña Impulsamos tu marca, de Publiluna",
+      "colores": {
+        "fondo": "#F4F4F6",
+        "barra": "#454ADE",
+        "acento": "#E4FF1A",
+        "marca": "#454ADE",
+        "tinta": "#151715",
+        "apoyo": "#4F5250",
+        "boton_fondo": "#454ADE",
+        "boton_texto": "#E4FF1A"
+      },
+      "posiciones": [
+        "cabecera"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "sigma-biotech",
+      "activo": true,
+      "anunciante": "Sigma Biotech",
+      "titulo": "I+D+i para la industria alimentaria",
+      "texto": "Centro de innovación privado que refuerza el I+D+i y la calidad de tu empresa.",
+      "boton": "Conocer Sigma Biotech",
+      "url": "https://www.sigmabiotech.es/",
+      "logo": "logo-sigma-biotech.webp",
+      "logo_alt": "Logotipo de Sigma Biotech",
+      "imagen": "foto-sigma-biotech.webp",
+      "imagen_alt": "Análisis de muestras en el laboratorio de Sigma Biotech",
+      "colores": {
+        "fondo": "#E3F3F4",
+        "barra": "#2C80C4",
+        "acento": "#46B1B2",
+        "marca": "#1F6AA5",
+        "tinta": "#0D285E",
+        "apoyo": "#3C3C3C",
+        "boton_fondo": "#46B1B2",
+        "boton_texto": "#0D285E"
+      },
+      "posiciones": [
+        "cabecera"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "inbox2drive",
+      "activo": true,
+      "anunciante": "Inbox2Drive AI",
+      "titulo": "Tus emails tienen documentos. Los organizamos automáticamente.",
+      "texto": "Conecta tu correo y deja que la IA clasifique, organice y guarde tus documentos en Google Drive automáticamente.",
+      "boton": "Empezar gratis",
+      "url": "https://inbox2drive.com/",
+      "logo": "logo-inbox2drive.webp",
+      "logo_alt": "Logotipo de Inbox2Drive",
+      "imagen": "",
+      "imagen_alt": "",
+      "colores": {
+        "fondo": "#EEF5FF",
+        "barra": "#0062C0",
+        "acento": "#6366F1",
+        "marca": "#0062C0",
+        "tinta": "#0B1C38",
+        "apoyo": "#4A5560",
+        "boton_fondo": "#0062C0",
+        "boton_texto": "#FFFFFF"
+      },
+      "posiciones": [
+        "pie"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "enginai-factura",
+      "activo": true,
+      "anunciante": "Enginai Factura",
+      "titulo": "Facturas que cuadran desde el primer día",
+      "texto": "Completas, simplificadas y rectificativas, con IVA, recargo de equivalencia e IRPF. Registro VERI*FACTU y QR tributario.",
+      "boton": "Ver Enginai Factura",
+      "url": "https://enginaifacturas.cloud/",
+      "logo": "logo-enginai-factura.webp",
+      "logo_alt": "Logotipo de EnginAI Global Solutions, creadores de Enginai Factura",
+      "imagen": "foto-enginai-factura.webp",
+      "imagen_alt": "Mano escribiendo sobre un documento en una mesa de oficina",
+      "colores": {
+        "fondo": "#F3F5F9",
+        "barra": "#0D2B5E",
+        "acento": "#1F8A5B",
+        "marca": "#0D2B5E",
+        "tinta": "#0B1C38",
+        "apoyo": "#5A667C",
+        "boton_fondo": "#0D2B5E",
+        "boton_texto": "#FFFFFF"
+      },
+      "posiciones": [
+        "pie"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "wanloria",
+      "activo": true,
+      "anunciante": "Wanloria",
+      "titulo": "Convierte cada lugar en una historia",
+      "texto": "Planifica tu viaje día a día con horarios reales, descubre lo que merece la pena en cada ciudad y queda con tu gente.",
+      "boton": "Planificar mi viaje",
+      "url": "https://wanloria.cloud/",
+      "logo": "logo-wanloria.webp",
+      "logo_alt": "Icono de la app Wanloria",
+      "imagen": "foto-wanloria.webp",
+      "imagen_alt": "Ilustración de Wanloria con monumentos de varias ciudades del mundo",
+      "colores": {
+        "fondo": "#FFF4E8",
+        "barra": "#FF7355",
+        "acento": "#2CB6A2",
+        "marca": "#B8391F",
+        "tinta": "#242529",
+        "apoyo": "#484848",
+        "boton_fondo": "#FF7355",
+        "boton_texto": "#242529"
+      },
+      "posiciones": [
+        "pie"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    },
+    {
+      "id": "anuncia-aqui",
+      "activo": true,
+      "anunciante": "EnginAI Global Solutions",
+      "titulo": "¿Quieres anunciarte aquí?",
+      "texto": "Un espacio en Neto y Bruto para llegar a autónomos y pymes.",
+      "boton": "Anuncia aquí",
+      "url": "https://enginaiglobalsolutions.com/contacto.html",
+      "logo": "logo-enginai.webp",
+      "logo_alt": "Logotipo de EnginAI Global Solutions",
+      "imagen": "",
+      "imagen_alt": "",
+      "colores": {
+        "fondo": "#FFE9DF",
+        "barra": "#FF5410",
+        "acento": "",
+        "marca": "#B83A00",
+        "tinta": "#0B0E11",
+        "apoyo": "#4A5560",
+        "boton_fondo": "#FF5410",
+        "boton_texto": "#0B0E11"
+      },
+      "posiciones": [
+        "cabecera",
+        "pie"
+      ],
+      "peso": 1,
+      "inicio": "",
+      "fin": ""
+    }
+  ]
+}
